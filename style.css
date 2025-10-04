@@ -1,0 +1,68 @@
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    margin: 0%;
+}
+
+#navbar{
+width: 100%;
+
+text-align: center;
+
+}
+
+
+#logonav{
+    height: 80px;
+    width: 100%;
+    
+}
+
+p{ 
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.Titoli{
+    color:rgb(6, 27, 82)
+}
+
+
+#lista{
+    background-color: yellowgreen;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+#sfondo{
+    background-image: url(./Media/photoSfondo.avif)
+    
+}
+
+#maintitolo{
+    background-color: yellow;
+    
+}
+
+#maintitolo:hover{
+background-color: blueviolet;
+}
+
+a{
+    text-decoration: none;
+    padding: 40px;
+    padding-top: 0%;
+    
+}
+
+
+
+#articoli{
+display: flex;
+justify-content: space-between;
+text-align: center;
+
+}
+
+
